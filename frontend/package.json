@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.1",
-    "axios": "^1.6.8",
+    "axios": "^1.18.0",
     "element-plus": "^2.7.2",
     "file-saver": "^2.0.5",
     "vue": "^3.4.27",
@@ -18,7 +18,7 @@
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.0.4",
-    "vite": "^5.2.11"
+    "@vitejs/plugin-vue": "^6.0.8",
+    "vite": "^8.2.1"
   }
 }
